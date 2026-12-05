@@ -13,7 +13,7 @@ cask "hammer" do
   end
 
   name "Hammer"
-  desc "AI desktop app supporting Claude, ChatGPT, Kimi, and DeepSeek"
+  desc "Calm macOS desktop workspace for Claude, ChatGPT, Gemini, and more"
   homepage "https://github.com/dreamwords/hammer-releases"
 
   auto_updates true
