@@ -1,13 +1,13 @@
 cask "hammer" do
-  version "2.4.1"
+  version "2.5.0"
 
   on_arm do
-    sha256 "bea00af654c8235de109fcbf824ddf9ae50cf2b4276ef714819f1b5abd606431"
+    sha256 "a8a077c9e44325987fb7c80afc9b57e0c52dd3674ad5d54b0359268149248fd3"
 
     url "https://github.com/dreamwords/hammer-releases/releases/download/v#{version}/Hammer-#{version}-arm64.dmg"
   end
   on_intel do
-    sha256 "b500d3338085ec0f0b42de58029724ff5725de92dcc7ff2863d7381bd750b9e0"
+    sha256 "be469152721f55b04ef8e792a52245475f10cd379a5344c0fbaf6f6f1a39cf3d"
 
     url "https://github.com/dreamwords/hammer-releases/releases/download/v#{version}/Hammer-#{version}.dmg"
   end
